@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Portfolio Website</title>
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- External CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a href="#home" class="logo">Dave</a>
+    <div class="menu-toggle" onclick="toggleMenu()"></div>
+    <nav id="navLinks">
+      <a href="#home" class="active">Home</a>
+      <a href="#services">Services</a>
+      <a href="#skills">Skills</a>
+      <a href="#education">Education</a>
+      <a href="#experience">Experience</a>
+      <a href="#personal">Personal</a>
+    </nav>
+  </header>
+
+  <!-- HOME SECTION -->
+  <section class="home" id="home">
+    <img src="Prof.jpg" alt="Profile Photo" class="profile-pic" />
+    <div class="home-text">
+      <h1>Hi, It's <span>Dave</span></h1>
+      <div class="subtitle">I'm a Computer Engineer</div>
+      <div class="description">
+        Passionate about automation, responsive design, and creating user-friendly digital experiences.
+        I also provide virtual assistance and administrative support to help businesses stay organized and efficient.
+        Willing to keep learning and honing my skills.
+      </div>
+
+      <div class="social-icons">
+        <a href="https://facebook.com/Daveolan03/" target="_blank"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://www.instagram.com/its_daverain/" target="_blank"><i class="fab fa-instagram"></i></a>
+        
+      </div>
+
+        <div class="hire-container">
+  <button class="btn" id="hireMeBtn">Hire Me</button>
+</div>
+
+<!-- Contact Form (hidden by default) -->
+<form id="contactForm" action="https://formspree.io/f/mnnzadgr" method="POST" style="display: none;">
+  <input type="text" name="name" placeholder="Your Name" required><br><br>
+  <input type="email" name="email" placeholder="Your Gmail" required><br><br>
+  <textarea name="message" rows="5" placeholder="Your Message" required></textarea><br><br>
+  <button type="submit" class="btn">Send</button>
+</form>
+
+<span id="thankYouMsg" style="display: none; color: #4caf50; font-weight: bold; margin-top: 15px;">✅ Thank you for trusting me!</span>
+
+    </div>
+  </section>
+
+  <!-- services -->
+  <section class="services" id="services" style="display: none;">
+    <h2 class="section-title">Services</h2>
+    <div class="service-list">
+      <div class="service-card">
+        <img src="virt.avif" alt="Virtual Assistance">
+        <h3>Virtual Assistance</h3>
+        <p>Helping you manage emails, schedules, data entry, and daily admin tasks with efficiency and accuracy.</p>
+      </div>
+
+      <div class="service-card">
+        <img src="Design.jpg" alt="Web Design">
+        <h3>Web Design</h3>
+        <p>Designing clean, responsive websites that reflect your brand and work seamlessly across all devices.</p>
+      </div>
+
+      <div class="service-card">
+        <img src="trouble.jpg" alt=" ">
+        <h3>IT Desktop Support</h3>
+        <p>Providing technical assistance to end-users for computer hardware, software, and network issues remotely.</p>
+      </div>
+    </div>
+  </section>
+   <!-- skills -->
+  <section class="skills" id="skills" style="display: none;">
+  <h2 class="section-title">Skills</h2>
+  <div class="skill-list">
+    <div class="skill-item">🖥️ PC Building & Troubleshooting</div>
+    <div class="skill-item">📷 CCTV Installation & Setup</div>
+    <div class="skill-item">📝 Virtual Assistance & Admin Support</div>
+    <div class="skill-item">📂 Microsoft Office 365 (Word, Excel, etc.)</div>
+    <div class="skill-item">💬 Customer Service & Communication</div>
+    <div class="skill-item tooltip">💻 Programming
+  <span class="tooltiptext">Python, C++, HTML+CSS, Java</span>
+</div>
+    <div class="skill-item tooltip">🚗 Driving Skills
+      <span class="tooltiptext">A,A1,A2,B,B1,B2</span>
+    </div>
+    <div class="skill-item">✅ Civil Service Passer (CSC)</div>
+    <div class="skill-item tooltip">🦺 COSH Training Certified
+      <span class="tooltiptext">Safety Officer 2</span>
+    </div>
+  </div>
+</section>
+<!--Education-->
+<section class="education" id="education" style="display: none;">
+  <h2 class="section-title">Education (Philippines)</h2>
+  <h2 class="section-title">Region 8</h2>
+  <div class="education-list">
+
+    <div class="edu-card">
+      <h3>Primary Education</h3>
+      <p class="edu-years">2007 – 2013</p>
+      <p class="edu-details">Holy Child Parish School Of Isabel,Leyte Inc., Isabel, Leyte [6539]</p>
+    </div>
+
+    <div class="edu-card">
+      <h3>Junior High School</h3>
+      <p class="edu-years">2013 – 2017</p>
+      <p class="edu-details">Holy Child Parish School Of Isabel,Leyte Inc., Isabel, Leyte [6539]</p>
+    </div>
+
+    <div class="edu-card">
+      <h3>Senior High School</h3>
+      <p class="edu-years">2018 – 2020</p>
+      <p class="edu-details">Strand: Science Technology Engineering and Mathematics (STEM)</p>
+      <p class="edu-details">Western Leyte College of Ormoc, City., Ormoc City, Leyte [6541]</p>
+    </div>
+    
+    <div class="edu-card">
+      <h3>College</h3>
+      <p class="edu-years">2020 – 2024</p>
+       <p class="edu-details">BACHELOR OF SCIENCE IN COMPUTER ENGINEER</p>
+      <p class="edu-details">Western Leyte College Of Ormoc City, Ormoc City [6541]</p>
+    </div>  
+  </div>
+</section>
+<!--Experience-->
+<section class="experience" id="experience" style="display: none;">
+  <h2 class="section-title">Experience</h2>
+  <div class="experience-list">
+
+    <div class="exp-card">
+      <h3>IT Support Technician</h3>
+      <p class="exp-years">2024 – 2025
+      </p>
+      <p class="exp-details">BetWin Marketing, Ormoc City</p>
+      <ul class="exp-tasks">
+        <li>Provided technical support for hardware and software issues</li>
+        <li>Assisted with CCTV installation and troubleshooting</li>
+        <li>Handled maintenance of computer systems and networking</li>
+        <li>Troubleshooting Printers</li>
+        <li>Created Inventory System</li>
+        <li>Maintained documentation and logs</li>
+      </ul>
+    </div>
+
+    <div class="exp-card">
+      <h3>Freelance It Desk Support</h3>
+      <p class="exp-years">2024 – 2025</p>
+      <p class="exp-details">Remote / Online</p>
+      <ul class="exp-tasks">
+        <li>Responded to user inquiries and technical issues via chat/email</li>
+        <li>Performed remote diagnostics and issue resolution</li>
+        <li>Data Entry</li>
+      </ul>
+    </div>
+
+  </div>
+</section>
+<!--Personal-->
+ <section class="personal" id="personal" style="display: none;">
+  <h2 class="section-title">Personal Data</h2>
+  <div class="personal-info">
+
+    <div class="row">
+      <div class="label">Surname:</div>
+      <div class="value">OLAN</div>
+    </div>
+
+    <div class="row">
+      <div class="label">First Name:</div>
+      <div class="value">CHARLES ALVIN DAVE</div>
+    </div>
+
+    <div class="row">
+      <div class="label">Middle Name:</div>
+      <div class="value">TERO</div>
+    </div>
+
+    <div class="row">
+      <div class="label">Birthdate:</div>
+      <div class="value">07/01/2001</div>
+    </div>
+
+    <div class="row">
+      <div class="label">Birthplace:</div>
+      <div class="value">ORMOC CITY, LEYTE</div>
+    </div>
+    <div class="row">
+      <div class="label">Age:</div>
+      <div class="value">24</div>
+    </div>
+
+
+    <div class="row">
+      <div class="label">Address:</div>
+      <div class="value">DOÑA FELIZA MEJIA, STO NIÑO AVE., ORMOC CITY</div>
+    </div>
+
+    <div class="row">
+      <div class="label">Religion:</div>
+      <div class="value">ROMAN CATHOLIC</div>
+    </div>
+
+    <div class="row">
+      <div class="label">Contact Number:</div>
+      <div class="value">09659865293</div>
+    </div>
+
+    <div class="row">
+      <div class="label">Email:</div>
+      <div class="value">olan.charlesalvindave@gmail.com</div>
+    </div>
+
+  </div>
+</section>
+<footer class="site-footer">
+  © 2025 Dave Olan. All rights reserved.
+</footer>
+
+ <script>
+  function showSection(id) {
+    document.querySelectorAll('section').forEach(section => {
+      section.style.display = 'none';
+    });
+
+    const target = document.getElementById(id);
+    if (target) {
+      if (target.classList.contains('home')) {
+        target.style.display = 'flex';
+      } else {
+        target.style.display = 'block';
+      }
+    }
+
+    document.querySelectorAll('nav a').forEach(link => link.classList.remove('active'));
+    const activeLink = document.querySelector(`a[href="#${id}"]`);
+    if (activeLink) activeLink.classList.add('active');
+  }
+
+  document.querySelectorAll('nav a').forEach(link => {
+    link.addEventListener('click', function (e) {
+      e.preventDefault();
+      const sectionId = this.getAttribute('href').replace('#', '');
+      showSection(sectionId);
+
+      // Close mobile menu if open
+      
+    });
+  });
+
+  window.onload = () => {
+    showSection('home');
+  };
+
+  document.getElementById("hireMeBtn").addEventListener("click", function () {
+    this.style.display = "none";
+    document.getElementById("contactForm").style.display = "block";
+  });
+
+  // Intercept form submission
+  document.getElementById("contactForm").addEventListener("submit", function (e) {
+    e.preventDefault(); // prevent default behavior
+
+    const form = e.target;
+    const data = new FormData(form);
+
+    fetch(form.action, {
+      method: "POST",
+      body: data,
+      headers: {
+        'Accept': 'application/json'
+      }
+    }).then(response => {
+      form.style.display = "none";
+      document.getElementById("thankYouMsg").style.display = "block";
+    }).catch(error => {
+      alert("Something went wrong. Please try again.");
+    });
+  });
+
+  function toggleMenu() {
+    document.getElementById("navLinks").classList.toggle("show");
+  }
+</script>
+
+</body>
+
+</html>
